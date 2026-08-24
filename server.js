@@ -89,7 +89,7 @@ async function sendPaymentEmail(userId, details) {
 
 // ─── MONEY FUSION ─────────────────────────────────────────────────────────
 const CONFIG = {
-  API_URL:    "https://pay.moneyfusion.net/Paiements_m/7da7654df194be93/pay/",
+  API_URL:    "https://pay.moneyfusion.net/Paiements_m/2d3e059e6cf5e1df/pay/",
   STATUS_URL: "https://pay.moneyfusion.net/paiementNotif",
   API_KEY:    "",
 };
